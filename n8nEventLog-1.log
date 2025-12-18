@@ -1,0 +1,2 @@
+{"__type":"$$EventMessageAudit","id":"9c08dddf-c9b4-486a-be92-c56e046f051a","ts":"2025-11-24T18:40:46.038-05:00","eventName":"n8n.audit.user.login.success","message":"n8n.audit.user.login.success","payload":{"userId":"b9a4e6a3-20e6-4d9e-8800-5664f58b602a","_email":"augustocraft02@gmail.com","_firstName":"Augusto","_lastName":"Ascencio","globalRole":"global:owner","authenticationMethod":"email"}}
+{"__type":"$$EventMessageConfirm","confirm":"9c08dddf-c9b4-486a-be92-c56e046f051a","ts":"2025-11-24T18:40:46.039-05:00","source":{"id":"0","name":"eventBus"}}
